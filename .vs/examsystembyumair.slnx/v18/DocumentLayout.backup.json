@@ -1,0 +1,216 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|c:\\users\\useer\\desktop\\examsystembyumair\\examsystembyumair\\database\\resultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|solutionrelative:examsystembyumair\\database\\resultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|c:\\users\\useer\\desktop\\examsystembyumair\\examsystembyumair\\forms\\examform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|solutionrelative:examsystembyumair\\forms\\examform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\models\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|solutionrelative:examsystembyumair\\models\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\models\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|solutionrelative:examsystembyumair\\models\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\models\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|solutionrelative:examsystembyumair\\models\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\database\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|solutionrelative:examsystembyumair\\database\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\database\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|solutionrelative:examsystembyumair\\database\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\forms\\examform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|solutionrelative:examsystembyumair\\forms\\examform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\database\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|solutionrelative:examsystembyumair\\database\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\forms\\resultentryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|solutionrelative:examsystembyumair\\forms\\resultentryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\database\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|solutionrelative:examsystembyumair\\database\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6516F20-C34F-4751-9091-DE5A03088F9E}|examsystembyumair\\examsystembyumair.csproj|solutionrelative:examsystembyumair\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ResultRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\database\\ResultRepository.cs",
+              "RelativeDocumentMoniker": "examsystembyumair\\database\\ResultRepository.cs",
+              "ToolTip": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\database\\ResultRepository.cs",
+              "RelativeToolTip": "examsystembyumair\\database\\ResultRepository.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:24:19.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExamForm.cs",
+              "DocumentMoniker": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\forms\\ExamForm.cs",
+              "RelativeDocumentMoniker": "examsystembyumair\\forms\\ExamForm.cs",
+              "ToolTip": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\forms\\ExamForm.cs",
+              "RelativeToolTip": "examsystembyumair\\forms\\ExamForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T05:44:57.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\models\\Result.cs",
+              "RelativeDocumentMoniker": "examsystembyumair\\models\\Result.cs",
+              "ToolTip": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\models\\Result.cs",
+              "RelativeToolTip": "examsystembyumair\\models\\Result.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T11:53:04.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\models\\Exam.cs",
+              "RelativeDocumentMoniker": "examsystembyumair\\models\\Exam.cs",
+              "ToolTip": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\models\\Exam.cs",
+              "RelativeToolTip": "examsystembyumair\\models\\Exam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T11:51:37.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\database\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "examsystembyumair\\database\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\database\\DatabaseHelper.cs",
+              "RelativeToolTip": "examsystembyumair\\database\\DatabaseHelper.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T11:49:18.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ResultEntryForm.cs",
+              "DocumentMoniker": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\forms\\ResultEntryForm.cs",
+              "RelativeDocumentMoniker": "examsystembyumair\\forms\\ResultEntryForm.cs",
+              "ToolTip": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\forms\\ResultEntryForm.cs",
+              "RelativeToolTip": "examsystembyumair\\forms\\ResultEntryForm.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwBIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T07:56:37.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\models\\Program.cs",
+              "RelativeDocumentMoniker": "examsystembyumair\\models\\Program.cs",
+              "ToolTip": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\models\\Program.cs",
+              "RelativeToolTip": "examsystembyumair\\models\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T11:16:32.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "loginform.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\database\\loginform.cs",
+              "RelativeDocumentMoniker": "examsystembyumair\\database\\loginform.cs",
+              "ToolTip": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\database\\loginform.cs [Design]",
+              "RelativeToolTip": "examsystembyumair\\database\\loginform.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:58:17.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\database\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "examsystembyumair\\database\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\database\\StudentRepository.cs",
+              "RelativeToolTip": "examsystembyumair\\database\\StudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T11:14:21.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExamForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\forms\\ExamForm.cs",
+              "RelativeDocumentMoniker": "examsystembyumair\\forms\\ExamForm.cs",
+              "ToolTip": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\forms\\ExamForm.cs [Design]",
+              "RelativeToolTip": "examsystembyumair\\forms\\ExamForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T05:44:45.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "loginform.cs",
+              "DocumentMoniker": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\database\\loginform.cs",
+              "RelativeDocumentMoniker": "examsystembyumair\\database\\loginform.cs",
+              "ToolTip": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\database\\loginform.cs",
+              "RelativeToolTip": "examsystembyumair\\database\\loginform.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAACEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T11:03:56.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "examsystembyumair\\forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\USeer\\Desktop\\examsystembyumair\\examsystembyumair\\forms\\MainForm.cs",
+              "RelativeToolTip": "examsystembyumair\\forms\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T11:18:00.514Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
